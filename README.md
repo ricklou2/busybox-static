@@ -69,6 +69,10 @@ sh build/build-all-8.sh
 | arm64 | aarch64-linux-musl | aarch64-linux-android24 |
 | arm | arm-linux-musleabihf | armv7a-linux-androideabi24 |
 
+### License
+
+This project redistributes a static build of **busybox** under the **GNU GPL-2.0** license; see [LICENSE](LICENSE) for the full text. The upstream source and copyright belong to the original authors.
+
 ---
 
 ## 简体中文
@@ -136,6 +140,10 @@ sh build/build-all-8.sh
 | arm64 | aarch64-linux-musl | aarch64-linux-android24 |
 | arm | arm-linux-musleabihf | armv7a-linux-androideabi24 |
 
+### 许可证
+
+本项目以 **GNU GPL-2.0** 许可证重新分发 **busybox** 的静态构建，完整文本见 [LICENSE](LICENSE)。上游源码与版权归原作者所有。
+
 ---
 
 ## 繁體中文
@@ -202,3 +210,6 @@ sh build/build-all-8.sh
 | x86 | x86-linux-musl | i686-linux-android24 |
 | arm64 | aarch64-linux-musl | aarch64-linux-android24 |
 | arm | arm-linux-musleabihf | armv7a-linux-androideabi24 |
+### 授權條款
+
+本計畫以 **GNU GPL-2.0** 授權條款重新散佈 **busybox** 的靜態建構，完整內容見 [LICENSE](LICENSE)。上游原始碼與版權歸原作者所有。
